@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy 2nd Monthsarry — For Trisha 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --pink-light:#ffd6e8;
+      --pink-mid:#ff9dc6;
+      --pink-strong:#ff4d6d;
+      --red-love:#ff003c;
+      --text:#4b2a39;
+    }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    
+    body {
+      font-family:"Poppins",sans-serif;
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:40px 20px;
+      color:var(--text);
+      position:relative;
+      /* Background photo */
+      background:url('motmot.jpg') center/cover no-repeat fixed;
+    }
+
+    /* Optional overlay to make text readable */
+    body::before {
+      content:"";
+      position:absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background:rgba(0,0,0,0.25); /* dims the photo slightly */
+      z-index:0;
+    }
+
+    .card {
+      position:relative;
+      z-index:1;
+      background:rgba(255,255,255,0.85);
+      border-radius:28px;
+      box-shadow:0 20px 60px rgba(0,0,0,0.3);
+      border:2px solid rgba(255,77,109,0.15);
+      max-width:900px;
+      width:100%;
+      padding:34px;
+      backdrop-filter:blur(8px);
+    }
+
+    .title {
+      font-family:"Great Vibes",cursive;
+      font-size:48px;
+      color:var(--red-love);
+      margin-bottom:6px;
+      text-shadow:0 2px 10px rgba(255,77,109,0.3);
+      text-align:center;
+    }
+
+    .sub {
+      text-align:center;
+      font-size:15px;
+      color:#7b475f;
+      margin-bottom:20px;
+      font-weight:600;
+    }
+
+    .highlight {
+      color:#ff4d6d;
+      font-weight:700;
+      text-shadow:0 0 8px rgba(255,77,109,0.4);
+    }
+
+    .message {
+      background:rgba(255,255,255,0.75);
+      border-radius:16px;
+      padding:14px 18px;
+      line-height:1.6;
+      font-size:16px;
+      box-shadow:inset 0 1px 2px rgba(255,255,255,0.8);
+      color:#4b2a39;
+      white-space:pre-wrap;
+    }
+
+    .buttons {
+      margin-top:18px;
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      gap:6px;
+    }
+
+    .play-btn {
+      background:linear-gradient(90deg,var(--pink-strong),var(--red-love));
+      color:white;
+      border:none;
+      border-radius:999px;
+      padding:12px 20px;
+      font-weight:700;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      cursor:pointer;
+      box-shadow:0 8px 22px rgba(255,0,60,0.25);
+      transition:transform .15s ease,box-shadow .15s ease;
+    }
+    .play-btn:hover { transform:scale(1.04); }
+    .small { font-size:13px; color:#7b475f; }
+    .footer-note { margin-top:12px; font-size:13px; color:#77485b; text-align:center; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="title">Happy 2nd Monthsarry 💖</div>
+    <div class="sub">
+      To my baby, my love, my everything — 
+      <span class="highlight">Trisha T. Cosep</span>
+    </div>
+
+    <div class="message">
+HELLO MY BABY, MY LOVE, MY LANGGING, MY EVERYTHING 💖
+
+Happy 2nd monthsarry, lovelove!!! 🥹🤍
+Omg 2nd na gyud taaa HAAHAHAHA grabe ka dali sa panahon Sa una kay suplado ra kaayo ko nimo, nonchalant ba, pero karon mangluod na dayon kung dili tagaan ug kiss 😜 HAHAHAHA
+
+Two months pa lang pero grabe na ka daghan ug memories nato, love. Every moment nga uban ta bisag simple lang happy na kaayo ko. It honestly feels like dugay na ta magkaila, kay nagkasinabot gyud ta sa tanan, G na G sa tanan ifykyk😜
+
+Thank you so much, mylove, sa imong love, care, ug effort nga kanunay nimo ginahatag sa akoa. Sa imong pag-anhi palang appreciated na kaayo na, sa imong pagpakita nga gi value ko, ug sa imong pagpa-feel nga importante ko, I really appreciate everything. Dili lang ko thankful, love, pero proud kaayo ko nga ikaw akong girlfriend🥰🥰
+
+And love, I hope you don’t change, ha? Stay the same sweet, caring, and maldita person nga akong gi pangga. Kay mao na nga version nimo ang akong gi love ug gi keep always hehe, stay honest, pure, and loyal baby.
+
+Sayang lang nga dili ta magkuyog karon kay naa pa’y klase😔😔 pero okay ra, bawi ta sunod kay naa pay mas nindot nga plan si Lord for us🫰🏻
+
+I love you so much, loveloveee!!! 
+Thank you for staying, for loving me, and for making every single day happier and more meaningful.
+Happy 2nd monthsarry, my everything. 🙇‍♂️🤍
+
+Forever yours, 
+<span class="highlight">Jhoe Rhence Baer 💞</span>
+    </div>
+
+    <div class="buttons">
+      <button class="play-btn" id="playBtn">
+        ❤️ <span id="playLabel">Play "PALAGI" — TJ Monterde</span>
+      </button>
+      <div class="small">CLICK THE BUTTON TO PLAY YOUR FAV SONG BABYYY!!!</div>
+    </div>
+
+    <div class="footer-note">Made with all my love 💌</div>
+
+    <audio id="song" loop>
+      <source src="PALAGI - TJxKZ _ LIVE SESSIONS [fu9yk7gCTbc].mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <script>
+    const audio=document.getElementById('song');
+    const btn=document.getElementById('playBtn');
+    const label=document.getElementById('playLabel');
+    btn.addEventListener('click',()=>{
+      if(audio.paused){
+        audio.play();
+        label.textContent='Playing "PALAGI" — enjoy 💕';
+      }else{
+        audio.pause();
+        label.textContent='Paused — click to play';
+      }
+    });
+  </script>
+</body>
+</html>
+
